@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Collaborative Storytelling</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div>
+            <h1>Collaborative Storytelling</h1>
+            <p>Distributed Multi-Agent AI System</p>
+        </div>
+
+        <span id="backend-status">Checking connection...</span>
+    </header>
+
+    <main>
+
+        <section class="panel">
+            <h2>Create Your Story</h2>
+
+            <label for="prompt">Story prompt</label>
+
+            <textarea
+                id="prompt"
+                placeholder="Enter your story idea or prompt..."
+                rows="4"></textarea>
+
+            <div class="buttons">
+                <button id="generate-btn">
+                    Generate Story
+                </button>
+
+                <button id="continue-btn">
+                    Continue Story
+                </button>
+
+                <button id="reset-btn">
+                    New Story
+                </button>
+            </div>
+
+            <p id="message" role="status"></p>
+        </section>
+
+        <section class="agents">
+
+            <div class="agent-card">
+                <h3>Plot Agent</h3>
+                <p>Develops events and plot</p>
+            </div>
+
+            <div class="agent-card">
+                <h3>Character Agent</h3>
+                <p>Develops characters</p>
+            </div>
+
+            <div class="agent-card">
+                <h3>Dialogue Agent</h3>
+                <p>Creates character dialogue</p>
+            </div>
+
+        </section>
+
+        <section class="panel">
+
+            <div class="story-heading">
+                <h2>Generated Story</h2>
+
+                <span>
+                    Version: <strong id="version">0</strong>
+                </span>
+            </div>
+
+            <div id="loading" hidden>
+                Generating your story. Please wait...
+            </div>
+
+            <div id="story">
+                Your story will appear here.
+            </div>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>Agent Contributions</h2>
+
+            <div id="contributions">
+                Individual agent contributions will appear
+                here after generation.
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Powered by CrewAI, Gemini, Docker Swarm and Redis
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
